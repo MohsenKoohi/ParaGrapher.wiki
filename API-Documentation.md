@@ -4,7 +4,7 @@ ParaGrapher, https://blogs.qub.ac.uk/DIPSA/ParaGrapher,
 is a graph loading API and library designed to provide efficient loading and
 decompression of the large-scale graph datasets. 
 The design steps, functionality, and evaluation of the ParaGrapher has been explained in
-[a separate document](raw/main/doc/ParaGrapher-arXiv-v2.pdf), 
+[a separate document](../raw/main/doc/ParaGrapher-arXiv-v2.pdf), 
 and in this document, 
 we explain the functions and definitions in ParaGrapher API. 
 The ParaGrapher header file can be accessed on [include/paragrapher.h](../blob/main/include/paragrapher.h).
