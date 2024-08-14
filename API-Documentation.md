@@ -7,7 +7,7 @@ The design steps, functionality, and evaluation of the ParaGrapher has been expl
 [a separate document](https://blogs.qub.ac.uk/dipsa/wp-content/uploads/sites/319/2024/05/ParaGrapher-arXiv.pdf), 
 and in this document, 
 we explain the functions and definitions in ParaGrapher API. 
-The ParaGrapher header file can be accessed on [include/paragrapher.h](../../blob/main/include/paragrapher.h).
+The ParaGrapher header file can be accessed on [include/paragrapher.h](../blob/main/include/paragrapher.h).
 
 Please note that most functions have two arguments **void\*\* args** and **int argc** that
 have been used to pass additional arguments (for sending input to the library or 
