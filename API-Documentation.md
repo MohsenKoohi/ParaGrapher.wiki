@@ -41,6 +41,7 @@ This function opens a graph specified by type and filename.
 - `name`: The file name or identifier for the graph.
 - `type`: The type of the graph, as defined by `paragrapher_graph_type` enum and listed in the following table.
 - `args`: Additional arguments required for opening the graph, specific to the graph type.
+  + `USE_PG_FUSE` (char*): For `PARAGRAPHER_CSX_WG_XXX`, to activate using [`pg_fuse`, ParaGrapher FUSE File System](../blob/main/doc/pg_fuse.md).
 - `argc`: The number of additional arguments.
 
 **Returns**:
